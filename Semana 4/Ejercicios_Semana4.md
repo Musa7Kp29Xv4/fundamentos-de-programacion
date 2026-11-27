@@ -56,9 +56,99 @@ Dada `ventas = [350, 120, 800, 45, 600]`, encuentra la mayor y la menor **con un
 **Salida:** `Mayor: 800 · Menor: 45`
 💡 Pista: empieza suponiendo que la primera venta es la mayor y la menor.
 
-### L7 🔴 Solo mayores de edad
-Dada `edades = [15, 22, 17, 30, 19, 12]`, construye una **nueva lista** con solo las edades de 18 o más y muestra cuántas son.
-**Salida:**
+### L7 # ACTIVIDAD 3 - TABLA DE PITAGORAS EN MATRIZ
+# Fundamentos de programacion
+# Semana 4
+
+# PARTE A: CONSTRUIR LA MATRIZ
+
+tabla = []
+
+for r in range(1, 11):
+    fila = []
+    for c in range(1, 11):
+        fila.append(r * c)
+    tabla.append(fila)
+
+
+# PARTE B: FUNCION PARA IMPRIMIR LA TABLA
+# Esta funcion no utiliza return.
+
+def imprimir_tabla(tabla):
+    for fila in tabla:
+        for n in fila:
+            print(n, end="\t")
+        print()
+
+
+# PARTE C: FUNCION PARA CONSULTAR UN PRODUCTO
+# Esta funcion consulta la matriz y utiliza return.
+# No se utiliza el operador de multiplicacion.
+
+def consultar_producto(tabla, renglon, columna):
+    return tabla[renglon - 1][columna - 1]
+
+
+# PARTE D: PROGRAMA PRINCIPAL
+
+print("TABLA DE PITAGORAS")
+print()
+
+imprimir_tabla(tabla)
+
+print()
+print("CONSULTA DE MULTIPLICACION")
+
+renglon = int(input("Ingresa el primer factor (1-10): "))
+
+while renglon < 1 or renglon > 10:
+    print("Fuera de rango. Ingresa un numero del 1 al 10.")
+    renglon = int(input("Ingresa el primer factor (1-10): "))
+
+columna = int(input("Ingresa el segundo factor (1-10): "))
+
+while columna < 1 or columna > 10:
+    print("Fuera de rango. Ingresa un numero del 1 al 10.")
+    columna = int(input("Ingresa el segundo factor (1-10): "))
+
+producto = consultar_producto(tabla, renglon, columna)
+
+print()
+print(f"{renglon} x {columna} = {producto}")
+# PARTE C: FUNCION PARA CONSULTAR UN PRODUCTO
+# Esta funcion consulta la matriz y utiliza return.
+# No se utiliza el operador de multiplicacion.
+
+def consultar_producto(tabla, renglon, columna):
+    return tabla[renglon - 1][columna - 1]
+
+
+# PARTE D: PROGRAMA PRINCIPAL
+
+print("TABLA DE PITAGORAS")
+print()
+
+imprimir_tabla(tabla)
+
+print()
+print("CONSULTA DE MULTIPLICACION")
+
+renglon = int(input("Ingresa el primer factor (1-10): "))
+
+while renglon < 1 or renglon > 10:
+    print("Fuera de rango. Ingresa un numero del 1 al 10.")
+    renglon = int(input("Ingresa el primer factor (1-10): "))
+
+columna = int(input("Ingresa el segundo factor (1-10): "))
+
+while columna < 1 or columna > 10:
+    print("Fuera de rango. Ingresa un numero del 1 al 10.")
+    columna = int(input("Ingresa el segundo factor (1-10): "))
+
+producto = consultar_producto(tabla, renglon, columna)
+
+print()
+print(f"{renglon} x {columna} = {producto}")
 ```
 Mayores de edad: 3
 [22, 30, 19]

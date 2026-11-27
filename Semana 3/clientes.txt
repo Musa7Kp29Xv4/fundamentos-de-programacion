@@ -1,0 +1,4 @@
+Fecha: 30/12/2026 | Tupla: (30, 12, 2026) | Usuario: Sofi
+Detalle: clientes frecuentes
+[30/12/2026] (Sofi) Juan Perez
+[30/12/2026] (Sofi) Itzel Cuevas

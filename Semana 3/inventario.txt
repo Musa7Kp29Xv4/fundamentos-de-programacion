@@ -1,0 +1,7 @@
+# Producto,Precio_Unitario,Stock_Inicial
+Maruchan,20,30
+Queso Oaxaca,25,15
+Huevo por kilo,46,20
+Sabritas,22,25
+Rollo de papel suelto,14,18
+Cigarros sueltos,8,50

@@ -1,0 +1,4 @@
+# Registro de ventas de RUCAM (iniciado el 30/12/2026)
+[30/12/2026] (Sofi) Venta #1 | Total: $409 | Pago: Efectivo | Cambio: $91.0 | Artículos: Maruchan x4 ($80), Queso Oaxaca x3 ($75), Huevo por kilo x2 ($92), Sabritas x5 ($110), Rollo de papel suelto x2 ($28), Cigarros sueltos x3 ($24)
+[30/12/2026] (Sofi) Venta #2 | Total: $635 | Pago: Tarjeta bancaria | Cambio: $0 | Artículos: Maruchan x4 ($80), Queso Oaxaca x5 ($125), Huevo por kilo x6 ($276), Sabritas x7 ($154)
+[30/12/2026] (Sofi) Venta #3 | Total: $472 | Pago: Efectivo | Cambio: $28.0 | Artículos: Maruchan x2 ($40), Queso Oaxaca x4 ($100), Huevo por kilo x3 ($138), Sabritas x5 ($110), Rollo de papel suelto x6 ($84)
